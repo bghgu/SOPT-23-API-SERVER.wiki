@@ -34,6 +34,15 @@ Content-Type: application/json
     "data": null
 }
 ```
+#### 중복 이메일
+
+```JSon
+{
+    "status": 400,
+    "message": "이미 존재하는 Email입니다.",
+    "data": null
+}
+```
 #### 회원 가입 실패
 
 ```json
