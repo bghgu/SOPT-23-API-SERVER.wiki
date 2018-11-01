@@ -157,13 +157,28 @@ Application: token
 #### 회원 정보 수정 성공
 
 ```json
-
+{
+    "status": 200,
+    "message": "회원 정보 수정 성공",
+    "data": {
+        "u_id": 1,
+        "u_name": "배다슬",
+        "u_part": "서버",
+        "u_profile": "https://s3.ap-northeast-2.amazonaws.com/sopt-23-api-test/Profile-icon-9.png",
+        "u_email": "1",
+        "auth": true
+    }
+}
 ```
 
 #### 회원 정보 수정 실패
 
 ```JSon
-
+{
+    "status": 400,
+    "message": "회원 정보 수정 실패",
+    "data": null
+}
 ```
 
 #### 인증 실패
