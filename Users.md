@@ -74,7 +74,7 @@ Authorization: token
 ### 요청 헤더
 
 ```json
-Content-Type: application/json
+
 ```
 
 ### 요청 바디
