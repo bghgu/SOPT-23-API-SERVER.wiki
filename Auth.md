@@ -28,9 +28,9 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 200,
-    "responseMessage": "Success Find User",
-    "responseData": {
+    "status": 200,
+    "message": "Success Find User",
+    "data": {
         "userIdx": 1,
         "email": "bghgu@naver.com",
         "name": "배다슬"
@@ -41,18 +41,18 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 404,
-    "responseMessage": "Not Find User",
-    "responseData": null
+    "status": 404,
+    "message": "Not Find User",
+    "data": null
 }
 ```
 #### INTERNAL SERVER ERROR
 
 ```json
 {
-    "statusCode": 500,
-    "responseMessage": "INTERNAL_SERVER_ERROR",
-    "responseData": null
+    "status": 500,
+    "message": "INTERNAL_SERVER_ERROR",
+    "data": null
 }
 ```
 ------
@@ -83,9 +83,9 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 200,
-    "responseMessage": "Login Success",
-    "responseData": {
+    "status": 200,
+    "message": "Login Success",
+    "data": {
         "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJEb0lUU09QVCIsInVzZXJfaWR4IjoxfQ.5lCvAqnzYP4-2pFx1KTgLVOxYzBQ6ygZvkx5jKCFM08"
     }
 }
@@ -94,18 +94,18 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 400,
-    "responseMessage": "Login Fail",
-    "responseData": null
+    "status": 400,
+    "message": "Login Fail",
+    "data": null
 }
 ```
 #### INTERNAL SERVER ERROR
 
 ```json
 {
-    "statusCode": 500,
-    "responseMessage": "INTERNAL_SERVER_ERROR",
-    "responseData": null
+    "status": 500,
+    "message": "INTERNAL_SERVER_ERROR",
+    "data": null
 }
 ```
 ------
@@ -128,9 +128,9 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 200,
-    "responseMessage": "Logout Success",
-    "responseData": "null"
+    "status": 200,
+    "message": "Logout Success",
+    "data": "null"
 }
 ```
 
@@ -138,9 +138,9 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 400,
-    "responseMessage": "Login Fail",
-    "responseData": null
+    "status": 400,
+    "message": "Login Fail",
+    "data": null
 }
 ```
 
@@ -148,10 +148,9 @@ Content-Type: application/json
 
 ```json
 {
-    "statusCode": 500,
-    "responseMessage": "INTERNAL_SERVER_ERROR",
-    "responseData": null
+    "status": 500,
+    "message": "INTERNAL_SERVER_ERROR",
+    "data": null
 }
 ```
-
 ------
