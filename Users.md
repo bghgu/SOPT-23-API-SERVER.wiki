@@ -74,18 +74,17 @@ Authorization: token
 ### 요청 헤더
 
 ```json
-
+Content-Type: multipart/form-data
 ```
 
 ### 요청 바디
 
 ```json
 {
-    "name" : "테스트",
-    "email" : "2",
-    "password" : "1234",
-    "part" : "서버",
-    "profile" : "파일"
+	"name" : "테스트",
+	"email" : "2",
+	"password" : "1234",
+	"part" : "서버"
 }
 ```
 
@@ -138,7 +137,7 @@ Authorization: token
 ### 요청 헤더
 
 ```json
-Content-Type: application/json
+Content-Type: multipart/form-data
 Application: token
 ```
 
@@ -298,5 +297,4 @@ Application: token
     "data": null
 }
 ```
-
 ------
