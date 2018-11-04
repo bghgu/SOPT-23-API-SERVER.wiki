@@ -81,10 +81,10 @@ Content-Type: multipart/form-data
 
 ```json
 {
-	"name" : "테스트",
-	"email" : "2",
-	"password" : "1234",
-	"part" : "서버"
+    "name" : "테스트",
+    "email" : "2",
+    "password" : "1234",
+    "part" : "서버"
 }
 ```
 
@@ -145,10 +145,10 @@ Application: token
 
 ```json
 {
-	"name" : "테스트",
-	"email" : "2",
-	"password" : "1234",
-	"part" : "서버"
+    "name" : "테스트",
+    "email" : "2",
+    "password" : "1234",
+    "part" : "서버"
 }
 ```
 
