@@ -2,7 +2,7 @@ Welcome to the SOPT-23-API-SERVER wiki!
 
 API 명세서
 
-* [로그인](Login)
+* [로그인](로그인)
 * 회원
   * [회원 조회](회원조회)
   * [회원 가입](회원가입)
